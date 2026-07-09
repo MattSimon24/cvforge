@@ -216,3 +216,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# ── Project-specific additions ──────────────────
+
+# Environment — never commit secrets
+.env
+.env.local
+.env*.local
+
+# Node / Next.js (frontend)
+node_modules/
+.next/
+out/
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.pdf
+*.fls
+*.fdb_latexmk
